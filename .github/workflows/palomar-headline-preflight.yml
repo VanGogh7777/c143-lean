@@ -1,0 +1,16 @@
+name: Palomar headline preflight
+'on':
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  prepare:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c24b5f1d249c7ada417b13c4875b126a40b693eb
+    with:
+      repository: VanGogh7777/c143-lean
+      commit: 26610183db02222e9c56f2bcf24800b1c2e203b5
+      pipeline_commit: c24b5f1d249c7ada417b13c4875b126a40b693eb
+      request_id: c143headline
+      mode: preflight
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","formalization_metadata_path":"formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
