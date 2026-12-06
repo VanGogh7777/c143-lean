@@ -1,0 +1,132 @@
+name = "BoseHubbardRootIdentification"
+version = "0.3.0"
+defaultTargets = ["Solution"]
+requiresModuleSystem = true
+moreLeanArgs = ["-j2", "-M8192", "-D", "Elab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "C143Proofs"
+srcDir = "proofs"
+roots = [
+  "C143ActualCommonNormalizer",
+  "C143ActualCompressedEdges",
+  "C143ActualCompressedRecipes",
+  "C143ActualDiagonalBracket",
+  "C143ActualFactorialMetricReversal",
+  "C143ActualFilteredHopping",
+  "C143ActualFiniteFock",
+  "C143ActualFiniteFockCutoffDraft",
+  "C143ActualFiniteSelectors",
+  "C143ActualFullSupportIteration",
+  "C143ActualGeneratedLie",
+  "C143ActualIntegralWeights",
+  "C143ActualInteriorDriftMonomial",
+  "C143ActualMomentUniqueness",
+  "C143ActualNoCollisionGram",
+  "C143ActualOccupation",
+  "C143ActualOddMoments",
+  "C143ActualPermittedAdjointWords",
+  "C143ActualPositiveDurationJetsDraft",
+  "C143ActualPositiveSuccessor",
+  "C143ActualPurePowers",
+  "C143ActualRestrictedShell",
+  "C143ActualRootAlgebra",
+  "C143ActualRootProgram",
+  "C143ActualShellWitness",
+  "C143ActualTargetCounting",
+  "C143ActualTargetWitness",
+  "C143ActualUniformCubic",
+  "C143ActualWeightedTransfer",
+  "C143CappedTaylor",
+  "C143CornerCloseness",
+  "C143DirectCornerReconstruction",
+  "C143DriveSectorBlocks",
+  "C143DrivenCap",
+  "C143DrivenCapLimit",
+  "C143DrivenCapMatrix",
+  "C143DrivenCapMatrixEvolution",
+  "C143DrivenCapResolvent",
+  "C143DrivenDomainBounds",
+  "C143DrivenFiniteCore",
+  "C143DrivenPropagator",
+  "C143DrivenRealization",
+  "C143DrivenTaylor",
+  "C143FiniteCoreHamiltonianFidelity",
+  "C143FiniteCorner",
+  "C143FinitePhysicalCorner",
+  "C143FinitePhysicalRootedIso",
+  "C143FixedCutoffCore",
+  "C143FreeSectorPropagator",
+  "C143HamiltonianNumberPreservation",
+  "C143HamiltonianQuadraticDomain",
+  "C143HilbertLadderEstimates",
+  "C143LiteralNumberSectors",
+  "C143LiteralObservation",
+  "C143MarkedCutoffTransfer",
+  "C143MarkedPhysicalCorner",
+  "C143NumberSectorFidelity",
+  "C143OccupationHamiltonian",
+  "C143OccupationHilbert",
+  "C143OccupationSectorSum",
+  "C143PhysicalHistory",
+  "C143PhysicalHistoryMatrixReadout",
+  "C143PhysicalTargetData",
+  "C143PhysicalTaylorWord",
+  "C143ReadoutOperators",
+  "C143RealReadout",
+  "C143RecipeCornerReconstruction",
+  "C143ResolventLimit",
+  "C143SectorCoreEmbedding",
+  "C143SectorGrowth",
+  "C143SectorHamiltonianClosure",
+  "C143TaylorObservation",
+  "C143TheoremOne",
+  "C143UncappedLadderCore",
+  "C143UncappedReconstruction",
+  "C143UnitaryLimit",
+  "C143WeightedCoreCommutators",
+  "C143WeightedLadderCore",
+  "C143WordTaylor"
+]
+
+[[lean_lib]]
+name = "Physicslib4"
+srcDir = "vendor/physicslib4"
+roots = [
+  "Physicslib4.Spectral.Basic",
+  "Physicslib4.Spectral.BorelCalculus",
+  "Physicslib4.Spectral.BorelClasses",
+  "Physicslib4.Spectral.ContinuousCalculus",
+  "Physicslib4.Spectral.Forms",
+  "Physicslib4.Spectral.OperatorIntegral",
+  "Physicslib4.Spectral.ProjectionValuedMeasure",
+  "Physicslib4.Spectral.SpectralTheorem",
+  "Physicslib4.Spectral.Spectrum",
+  "Physicslib4.Spectral.Stone.Basic",
+  "Physicslib4.Spectral.Stone.Exponential",
+  "Physicslib4.Spectral.Unbounded.AbstractCalculus",
+  "Physicslib4.Spectral.Unbounded.Basic",
+  "Physicslib4.Spectral.Unbounded.Cayley",
+  "Physicslib4.Spectral.Unbounded.DirectSum",
+  "Physicslib4.Spectral.Unbounded.FunctionalCalculus",
+  "Physicslib4.Spectral.Unbounded.Integral",
+  "Physicslib4.Spectral.Unbounded.Normal",
+  "Physicslib4.Spectral.Unbounded.Spectrum"
+]
+
+[[lean_lib]]
+name = "C143PalomarModel"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

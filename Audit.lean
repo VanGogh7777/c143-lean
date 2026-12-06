@@ -1,0 +1,11 @@
+module
+
+import Solution
+
+#print axioms C143Palomar.rooted_isomorphism_of_readout_equality
+#print axioms C143Palomar.NativeBridge.finiteObservation_eq_native
+#print axioms C143Palomar.NativeBridge.observation_eq_native
+#print axioms AbPhLean.C143TheoremOne.rootedIso_of_finite_recipe_observations
+#print axioms AbPhLean.C143TheoremOne.rootedIso_of_equal_observations
+#print axioms AbPhLean.C143DrivenDomain.settingPropagator_group
+#print axioms AbPhLean.C143DrivenDomain.cappedSettingPropagator_tendsto

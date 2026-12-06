@@ -1,0 +1,56 @@
+version: v0.3
+project:
+  name: Single-site identification of Bose–Hubbard graphs
+  description: Root-preserving graph identification from exact vacuum-started coherent controls and bounded root quadratures.
+  authors:
+  - Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+classification:
+  arxiv:
+  - math-ph
+  - quant-ph
+  msc2020:
+  - 05C60
+  - 81V70
+sources:
+- title: 'Single-site identification of Bose–Hubbard graphs: collective reconstruction and low-excitation limits'
+  authors:
+  - Mark Gladden
+  type: paper
+  relationship: formalizes
+  location: C143 v0.3, §2, Theorem 1 and Eqs. (1)–(4), with §4 and Appendix B for the observation bridge.
+  license: Apache-2.0
+  note: Included adopted manuscript, paper/c143_manuscript_v0_3_finaldraft.pdf.
+- title: Physicslib4 spectral library
+  authors:
+  - Lean Community
+  type: software
+  relationship: background
+  id: https://github.com/physicslib/physicslib4/tree/b760ec876c51f0705ebb07cbf28e517d2fc5a0cf
+  license: Apache-2.0
+  note: The adapted spectral and Stone modules provide the operator calculus for the uncapped evolution and cap limit.
+status:
+  scope: Theorem 1 with common finite site labels, known positive homogeneous couplings, and equality of both exact bounded root signals for all nonnegative duration vectors.
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+  - method: agent
+    framework: AbPh research and Lean verification workflows
+    tool_setup: Lean 4.36.0, pinned Mathlib, Physicslib4 spectral library, Lake Comparator and NanoDa
+    prompting_notes: AI systems assisted manuscript development and authored Lean proofs under human direction.
+  notes: Mark Gladden designed and directed AbPh through EQP AI and maintains the formalization as VanGogh7777.
+fidelity:
+  divergences: The standalone statement writes the uncapped expectation as the limit of actual total-number capped matrix expectations. The solution identifies those values with the bounded readouts of the literal uncapped Stone evolution. The support library also proves sufficiency of the finite common-normalizer and selected target word lists used in the manuscript.
+review:
+  status: agent-reviewed
+  notes: Independent joined source-fidelity review checked the native C143 v0.3 theorem and exact physical observation bridge on the historical pin.
+alignment:
+  statements:
+  - source: C143 v0.3, §2, Theorem 1, global bounded-readout implication.
+    lean: C143Palomar.rooted_isomorphism_of_readout_equality
+    module: Solution
+    status: proved
